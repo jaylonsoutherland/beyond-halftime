@@ -1,0 +1,589 @@
+[
+  {
+    "youtube": "SPZZoachaG4",
+    "performedOn": "2026-11-28",
+    "kind": "halftime",
+    "title": "Southern University halftime show",
+    "event": "Bayou Classic",
+    "creator": "Human Jukebox Media",
+    "bands": [
+      "southern"
+    ]
+  },
+  {
+    "youtube": "fR-4kOj2oXM",
+    "performedOn": "2026-11-28",
+    "kind": "halftime",
+    "title": "Grambling State halftime with Teddy Riley, Bobby Brown and LJai",
+    "event": "Bayou Classic",
+    "creator": "Grambling State World Famed Tiger Marching Band",
+    "bands": [
+      "grambling"
+    ]
+  },
+  {
+    "youtube": "01qM-kvsNWw",
+    "performedOn": "2026-11-21",
+    "kind": "halftime",
+    "title": "Bethune-Cookman halftime show",
+    "event": "Florida Classic",
+    "creator": "Florida Melanin",
+    "bands": [
+      "bcu"
+    ]
+  },
+  {
+    "youtube": "3RoYBGTxcsM",
+    "performedOn": "2026-11-21",
+    "kind": "halftime",
+    "title": "Florida A&M and Bethune-Cookman halftime shows",
+    "event": "Florida Classic",
+    "creator": "HBCU BAND TALK",
+    "bands": [
+      "famu",
+      "bcu"
+    ]
+  },
+  {
+    "youtube": "WETCQ1utHRY",
+    "performedOn": "2026-11-21",
+    "kind": "halftime",
+    "title": "Jackson State halftime show",
+    "event": "Soul Bowl",
+    "creator": "JAYYTV Videos",
+    "bands": [
+      "jackson"
+    ]
+  },
+  {
+    "youtube": "CwyZ4npLNyM",
+    "performedOn": "2026-11-21",
+    "kind": "fifth",
+    "title": "Jackson State vs. Alcorn State",
+    "event": "Soul Bowl",
+    "creator": "MarchingSport",
+    "bands": [
+      "jackson",
+      "alcorn"
+    ]
+  },
+  {
+    "youtube": "7flaskSEKjA",
+    "performedOn": "2026-11-21",
+    "kind": "fifth",
+    "title": "Alcorn State vs. Jackson State",
+    "event": "Soul Bowl",
+    "creator": "A1Media Bands",
+    "bands": [
+      "alcorn",
+      "jackson"
+    ],
+    "moments": [
+      {
+        "seconds": 32,
+        "title": "Jackson State opens with “Game Time”"
+      },
+      {
+        "seconds": 174,
+        "title": "Alcorn State answers with “What They Do”"
+      },
+      {
+        "seconds": 630,
+        "title": "Jackson State plays “Beauty”"
+      }
+    ]
+  },
+  {
+    "youtube": "AjxAs6fQ-5A",
+    "performedOn": "2026-11-21",
+    "kind": "halftime",
+    "title": "Texas Southern halftime vs. Arkansas–Pine Bluff",
+    "event": "Texas Southern Senior Night",
+    "creator": "Ocean of Soul Media",
+    "bands": [
+      "txsu"
+    ]
+  },
+  {
+    "youtube": "E7dcFQsYA7E",
+    "performedOn": "2026-11-21",
+    "kind": "fifth",
+    "title": "Texas Southern fifth quarter",
+    "event": "Texas Southern Senior Night",
+    "creator": "Ocean of Soul Media",
+    "bands": [
+      "txsu"
+    ]
+  },
+  {
+    "youtube": "qGGxdbN4JK4",
+    "performedOn": "2026-11-14",
+    "kind": "halftime",
+    "title": "South Carolina State halftime vs. North Carolina Central",
+    "event": "South Carolina State vs. North Carolina Central",
+    "creator": "Rickeytherealist1",
+    "bands": [
+      "scsu"
+    ]
+  },
+  {
+    "youtube": "pU1l1c0F2lY",
+    "performedOn": "2026-11-14",
+    "kind": "fifth",
+    "title": "South Carolina State vs. North Carolina Central",
+    "event": "South Carolina State vs. North Carolina Central",
+    "creator": "Rickeytherealist1",
+    "bands": [
+      "scsu",
+      "nccu"
+    ]
+  },
+  {
+    "youtube": "gU8Oww-itRA",
+    "performedOn": "2026-11-14",
+    "kind": "fifth",
+    "title": "Texas Southern vs. Alabama A&M",
+    "event": "Texas Southern vs. Alabama A&M",
+    "creator": "A1Media Bands",
+    "bands": [
+      "txsu",
+      "aamu"
+    ]
+  },
+  {
+    "youtube": "MjS7dIhfPfo",
+    "performedOn": "2026-11-14",
+    "kind": "zero",
+    "title": "Alabama A&M vs. Texas Southern",
+    "event": "Texas Southern vs. Alabama A&M",
+    "creator": "A1Media Bands",
+    "bands": [
+      "aamu",
+      "txsu"
+    ]
+  },
+  {
+    "youtube": "-bccM3akGb4",
+    "performedOn": "2026-11-07",
+    "kind": "zero",
+    "title": "Jackson State vs. Mississippi Valley State",
+    "creator": "MarchingSport",
+    "bands": [
+      "jackson",
+      "mvsu"
+    ]
+  },
+  {
+    "youtube": "xOSgOODPVvY",
+    "performedOn": "2026-11-07",
+    "kind": "fifth",
+    "title": "Norfolk State vs. North Carolina Central",
+    "creator": "Rickeytherealist1",
+    "bands": [
+      "norfolk",
+      "nccu"
+    ]
+  },
+  {
+    "youtube": "4qs0w8ffLhs",
+    "performedOn": "2026-11-07",
+    "kind": "fifth",
+    "title": "Albany State vs. Fort Valley State",
+    "event": "Fountain City Classic",
+    "creator": "A1Media Bands",
+    "bands": [
+      "albany",
+      "fortvalley"
+    ]
+  },
+  {
+    "youtube": "lM0lBnib8dU",
+    "performedOn": "2026-11-07",
+    "kind": "halftime",
+    "title": "Prairie View A&M halftime vs. Alabama A&M",
+    "creator": "Marching Storm Media",
+    "bands": [
+      "prairie"
+    ]
+  },
+  {
+    "youtube": "V83ajcoP1Ng",
+    "performedOn": "2026-11-07",
+    "kind": "halftime",
+    "title": "Texas Southern halftime vs. Alabama State",
+    "creator": "Ocean of Soul Media",
+    "bands": [
+      "txsu"
+    ]
+  },
+  {
+    "youtube": "Z_vevGU9BPg",
+    "performedOn": "2026-11-07",
+    "kind": "halftime",
+    "title": "Grambling State halftime vs. Arkansas–Pine Bluff",
+    "event": "Grambling State Senior Day",
+    "creator": "Grambling State World Famed Tiger Marching Band",
+    "bands": [
+      "grambling"
+    ]
+  },
+  {
+    "youtube": "wrHcn8Aa7R8",
+    "performedOn": "2026-10-31",
+    "kind": "zero",
+    "title": "Alabama State vs. Alabama A&M",
+    "event": "Magic City Classic",
+    "creator": "ShowtimeWeb",
+    "bands": [
+      "alst",
+      "aamu"
+    ]
+  },
+  {
+    "youtube": "L0uo5jhkhOE",
+    "performedOn": "2026-10-31",
+    "kind": "fifth",
+    "title": "Alabama State vs. Alabama A&M",
+    "event": "Magic City Classic",
+    "creator": "Marching Hornet Media",
+    "bands": [
+      "alst",
+      "aamu"
+    ]
+  },
+  {
+    "youtube": "sqFXN_TnVZg",
+    "performedOn": "2026-10-31",
+    "kind": "halftime",
+    "title": "Grambling State halftime vs. Texas Southern",
+    "creator": "Grambling State World Famed Tiger Marching Band",
+    "bands": [
+      "grambling"
+    ]
+  },
+  {
+    "youtube": "xmZ8E14dltE",
+    "performedOn": "2026-10-24",
+    "kind": "halftime",
+    "title": "Bethune-Cookman halftime vs. Jackson State",
+    "creator": "HBCU BAND TALK",
+    "bands": [
+      "bcu"
+    ]
+  },
+  {
+    "youtube": "OMKWLwKG1R0",
+    "performedOn": "2026-10-17",
+    "kind": "fifth",
+    "title": "Jackson State vs. Florida A&M",
+    "event": "Jackson State Homecoming",
+    "creator": "MarchingSport",
+    "bands": [
+      "jackson",
+      "famu"
+    ]
+  },
+  {
+    "youtube": "4Wg1Rv_gwwE",
+    "performedOn": "2026-10-17",
+    "kind": "zero",
+    "title": "Jackson State vs. Florida A&M",
+    "event": "Jackson State Homecoming",
+    "creator": "ShowtimeWeb",
+    "bands": [
+      "jackson",
+      "famu"
+    ]
+  },
+  {
+    "youtube": "-PhReTSguiE",
+    "performedOn": "2026-10-17",
+    "kind": "fifth",
+    "title": "Prairie View A&M homecoming fifth quarter",
+    "event": "Prairie View A&M Homecoming",
+    "creator": "Marching Storm Media",
+    "bands": [
+      "prairie"
+    ]
+  },
+  {
+    "youtube": "LIfXymfUEqY",
+    "performedOn": "2026-10-10",
+    "kind": "fifth",
+    "title": "Grambling State vs. Jackson State",
+    "creator": "MarchingSport",
+    "bands": [
+      "grambling",
+      "jackson"
+    ]
+  },
+  {
+    "youtube": "TIebtXTC91o",
+    "performedOn": "2026-10-10",
+    "kind": "halftime",
+    "title": "Prairie View A&M halftime vs. Southern",
+    "creator": "Marching Storm Media",
+    "bands": [
+      "prairie"
+    ]
+  },
+  {
+    "youtube": "-skesWiCXkA",
+    "performedOn": "2026-10-10",
+    "kind": "halftime",
+    "title": "North Carolina Central homecoming halftime",
+    "event": "North Carolina Central Homecoming",
+    "creator": "Rickeytherealist1",
+    "bands": [
+      "nccu"
+    ]
+  },
+  {
+    "youtube": "2dQ_BLQDDhM",
+    "performedOn": "2026-10-03",
+    "kind": "fifth",
+    "title": "Jackson State vs. Alabama A&M",
+    "event": "Gulf Coast Challenge",
+    "creator": "A1Media Bands",
+    "bands": [
+      "jackson",
+      "aamu"
+    ]
+  },
+  {
+    "youtube": "tIRLJCGj9_g",
+    "performedOn": "2026-10-03",
+    "kind": "halftime",
+    "title": "Hampton halftime vs. Howard",
+    "event": "Battle of the Real HU",
+    "creator": "The Hampton University Marching Force",
+    "bands": [
+      "hampton"
+    ]
+  },
+  {
+    "youtube": "ICE0oKVHqVE",
+    "performedOn": "2026-10-03",
+    "kind": "zero",
+    "title": "Jackson State vs. Alabama A&M",
+    "event": "Gulf Coast Challenge",
+    "creator": "A1Media Bands",
+    "bands": [
+      "jackson",
+      "aamu"
+    ]
+  },
+  {
+    "youtube": "cDc5ih1fKKc",
+    "performedOn": "2026-10-03",
+    "kind": "halftime",
+    "title": "Alabama A&M halftime vs. Jackson State",
+    "event": "Gulf Coast Challenge",
+    "creator": "Killa Kev Productions",
+    "bands": [
+      "aamu"
+    ]
+  },
+  {
+    "youtube": "MiuR5nx3DNo",
+    "performedOn": "2026-10-03",
+    "kind": "halftime",
+    "title": "Jackson State halftime vs. Alabama A&M",
+    "event": "Gulf Coast Challenge",
+    "creator": "Killa Kev Productions",
+    "bands": [
+      "jackson"
+    ]
+  },
+  {
+    "youtube": "L1aCU6xj_tQ",
+    "performedOn": "2026-09-26",
+    "kind": "zero",
+    "title": "Southern University vs. Jackson State",
+    "event": "Boombox Classic",
+    "creator": "Killa Kev Productions",
+    "bands": [
+      "southern",
+      "jackson"
+    ]
+  },
+  {
+    "youtube": "V4nOjNEnTPY",
+    "performedOn": "2026-09-26",
+    "kind": "halftime",
+    "title": "Southern University halftime show",
+    "event": "Boombox Classic",
+    "creator": "Human Jukebox Media",
+    "bands": [
+      "southern"
+    ]
+  },
+  {
+    "youtube": "s_tI5_1vz0o",
+    "performedOn": "2026-09-26",
+    "kind": "fifth",
+    "title": "Southern University vs. Jackson State",
+    "event": "Boombox Classic",
+    "creator": "Killa Kev Productions",
+    "bands": [
+      "southern",
+      "jackson"
+    ]
+  },
+  {
+    "youtube": "Fh5MuNk34Uo",
+    "performedOn": "2026-09-26",
+    "kind": "fifth",
+    "title": "Grambling State vs. Prairie View A&M",
+    "event": "State Fair Classic",
+    "creator": "StaleGrits",
+    "bands": [
+      "grambling",
+      "prairie"
+    ]
+  },
+  {
+    "youtube": "mDzGZVQU9Tw",
+    "performedOn": "2026-09-26",
+    "kind": "halftime",
+    "title": "Jackson State halftime show",
+    "event": "Boombox Classic",
+    "creator": "ShowtimeWeb",
+    "bands": [
+      "jackson"
+    ]
+  },
+  {
+    "youtube": "1dBMTnQ6b48",
+    "performedOn": "2026-09-26",
+    "kind": "halftime",
+    "title": "Grambling State halftime vs. Prairie View A&M",
+    "event": "State Fair Classic",
+    "creator": "Grambling State World Famed Tiger Marching Band",
+    "bands": [
+      "grambling"
+    ]
+  },
+  {
+    "youtube": "0k16eqy02Gk",
+    "performedOn": "2026-09-26",
+    "kind": "halftime",
+    "title": "Prairie View A&M halftime vs. Grambling State",
+    "event": "State Fair Classic",
+    "creator": "Marching Storm Media",
+    "bands": [
+      "prairie"
+    ]
+  },
+  {
+    "youtube": "7kzWS9ulnak",
+    "performedOn": "2026-09-26",
+    "kind": "halftime",
+    "title": "Shaw halftime vs. Livingstone",
+    "creator": "Rickeytherealist1",
+    "bands": [
+      "shaw"
+    ]
+  },
+  {
+    "youtube": "FxMiqJUb8Kg",
+    "performedOn": "2026-09-26",
+    "kind": "fifth",
+    "title": "Texas Southern vs. Alcorn State",
+    "event": "Alcorn State vs. Texas Southern",
+    "creator": "Ocean of Soul Media",
+    "bands": [
+      "txsu",
+      "alcorn"
+    ]
+  },
+  {
+    "youtube": "QnphVDrAFvE",
+    "performedOn": "2026-09-26",
+    "kind": "zero",
+    "title": "Alcorn State vs. Texas Southern",
+    "event": "Alcorn State vs. Texas Southern",
+    "creator": "A1Media Bands",
+    "bands": [
+      "alcorn",
+      "txsu"
+    ]
+  },
+  {
+    "youtube": "wXd8KAzIsM0",
+    "performedOn": "2026-09-19",
+    "kind": "zero",
+    "title": "Jackson State vs. Tuskegee",
+    "creator": "MarchingSport",
+    "bands": [
+      "jackson",
+      "tuskegee"
+    ]
+  },
+  {
+    "youtube": "8s0XUUdJdRg",
+    "performedOn": "2026-09-12",
+    "kind": "halftime",
+    "title": "Arkansas–Pine Bluff halftime show",
+    "event": "Southern Heritage Classic",
+    "creator": "Cary Clayton Media",
+    "bands": [
+      "uapb"
+    ]
+  },
+  {
+    "youtube": "XvDbR4zogIo",
+    "performedOn": "2026-09-06",
+    "kind": "fifth",
+    "title": "Texas Southern fifth quarter",
+    "event": "Labor Day Classic",
+    "creator": "Ocean of Soul Media",
+    "bands": [
+      "txsu"
+    ]
+  },
+  {
+    "youtube": "yV1Zn2rpc8k",
+    "performedOn": "2026-09-05",
+    "kind": "halftime",
+    "title": "Grambling State halftime vs. Central State",
+    "creator": "Grambling State World Famed Tiger Marching Band",
+    "bands": [
+      "grambling"
+    ]
+  },
+  {
+    "youtube": "0jX3ptuBog4",
+    "performedOn": "2026-08-29",
+    "kind": "fifth",
+    "title": "Jackson State vs. Tennessee State",
+    "event": "John A. Merritt Classic",
+    "creator": "JSU Bands",
+    "bands": [
+      "jackson",
+      "tennessee"
+    ]
+  },
+  {
+    "youtube": "cPM3EHfcnck",
+    "performedOn": "2026-08-29",
+    "kind": "halftime",
+    "title": "Prairie View A&M halftime at Tarleton State",
+    "event": "Season opener",
+    "creator": "Marching Storm Media",
+    "bands": [
+      "prairie"
+    ]
+  },
+  {
+    "youtube": "0Q0jVaCn7-8",
+    "performedOn": "2026-08-29",
+    "kind": "halftime",
+    "title": "Hampton’s Cookout Show, Part V",
+    "event": "Season opener",
+    "creator": "The Hampton University Marching Force",
+    "bands": [
+      "hampton"
+    ]
+  }
+]

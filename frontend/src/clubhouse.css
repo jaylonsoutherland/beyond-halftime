@@ -1,0 +1,177 @@
+/* The profile door and BEAT share a dark, stadium-inspired surface in every theme. */
+.private-gate:has(.clubhouse-entry) {
+  justify-content: center;
+  padding: clamp(20px, 5vw, 64px);
+  background: radial-gradient(ellipse at 50% 0%, var(--slate), var(--midnight) 64%);
+}
+.private-entry.clubhouse-entry, .local-member-gate.clubhouse-entry {
+  width: min(100%, 570px);
+  max-width: none;
+  padding: clamp(20px, 5vw, 42px);
+  background: var(--midnight);
+  color: var(--on-dark);
+  border: 1px solid var(--slate);
+  border-top: 2px solid var(--gold);
+  border-radius: var(--radius-lg);
+  --focus: var(--gold);
+}
+.local-member-gate.clubhouse-entry { margin-inline: auto; }
+.clubhouse-entry > h1 { font-size: clamp(2rem, 5vw, 3.3rem); line-height: .98; margin: var(--space-3) 0 var(--space-5); }
+.clubhouse-entry .private-divider { margin-block: var(--space-5); }
+.clubhouse-stage { animation: clubhouse-enter var(--speed-page) var(--ease-out) both; }
+.clubhouse-stage h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1; margin: 0 0 var(--space-2); }
+.clubhouse-stage h2:focus { outline: none; }
+.clubhouse-stage p, .clubhouse-entry .check { color: var(--on-dark-muted); }
+.clubhouse-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(8px, 2.5vw, 16px);
+  margin-top: var(--space-5);
+}
+.clubhouse-tile {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  justify-items: start;
+  gap: var(--space-4) var(--space-2);
+  min-width: 0;
+  padding: clamp(10px, 2.3vw, 21px);
+  min-height: 112px;
+  background: #182337;
+  color: var(--on-dark);
+  border: 1px solid #596980;
+  border-radius: var(--radius-md);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--speed-quick), border-color var(--speed-quick), transform var(--speed-quick);
+}
+.clubhouse-tile:hover { border-color: var(--tile-accent); background: #253249; transform: translateY(-2px); }
+.clubhouse-tile strong { font-size: clamp(1rem, 3.8vw, 1.25rem); }
+.clubhouse-tile .clubhouse-avatar { grid-column: 1 / -1; }
+.clubhouse-tile > svg { color: var(--tile-accent); }
+[data-accent="gold"] { --tile-accent: var(--gold); }
+[data-accent="silver"] { --tile-accent: var(--silver); }
+.clubhouse-avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: clamp(42px, 8vw, 59px);
+  aspect-ratio: 1;
+  background: var(--tile-accent);
+  border: 2px solid #10182840;
+  border-radius: 50%;
+  color: var(--midnight);
+  font: 800 clamp(1.15rem, 3.5vw, 1.55rem)/1 var(--head);
+  letter-spacing: .06em;
+}
+.clubhouse-profile-title { display: flex; align-items: center; gap: var(--space-4); }
+.clubhouse-profile-title p, .clubhouse-profile-title h2 { margin-bottom: 0; }
+.clubhouse-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  margin-bottom: var(--space-3);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--on-dark-muted);
+  cursor: pointer;
+}
+.clubhouse-back:hover, .clubhouse-entry .member-login-switch { color: var(--gold); }
+.clubhouse-entry .member-login { margin-top: var(--space-4); }
+.clubhouse-entry .field > span { color: var(--on-dark); }
+.clubhouse-entry .member-login-switch { min-height: 44px; }
+.clubhouse-entry .member-login .form-error { color: #782321; }
+[data-theme=dark] .clubhouse-entry .member-login .form-error { color: #ffd1d4; }
+.clubhouse-actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
+.clubhouse-actions .panel { padding: var(--space-5); text-decoration: none; }
+.clubhouse-actions .panel:hover { background: var(--surface-warm); }
+.clubhouse-actions h2 { margin-bottom: var(--space-1); }
+.clubhouse-actions p { color: var(--muted); margin: 0; }
+
+.beat-panel {
+  margin-bottom: var(--space-5);
+  padding: clamp(14px, 3vw, 26px);
+  background: var(--midnight);
+  color: var(--on-dark);
+  border: 1px solid var(--slate);
+  border-radius: var(--radius-lg);
+  --focus: var(--gold);
+}
+.beat-top, .beat-label, .beat-toggle, .beat-link, .beat-celebration { display: flex; align-items: center; gap: var(--space-2); }
+.beat-top { justify-content: space-between; }
+.beat-label { flex-wrap: wrap; color: var(--gold); font-weight: 800; letter-spacing: .12em; }
+.beat-label span { color: var(--on-dark-muted); font-size: var(--text-xs); font-weight: 500; letter-spacing: 0; }
+.beat-toggle, .beat-link {
+  width: fit-content;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  background: #1c293d;
+  color: var(--on-dark);
+  border: 1px solid #596980;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: var(--text-sm);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.beat-toggle:hover, .beat-link:hover { color: var(--gold); border-color: var(--gold); }
+.beat-content {
+  display: grid;
+  grid-template-columns: minmax(135px, 225px) minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: center;
+  margin-top: var(--space-3);
+}
+.beat-content[hidden] { display: none; }
+.beat-message {
+  position: relative;
+  padding: clamp(14px, 3vw, 24px);
+  background: #182337;
+  border: 1px solid #596980;
+  border-radius: var(--radius-md);
+}
+.beat-message::before {
+  position: absolute;
+  top: 38px;
+  left: -7px;
+  width: 12px;
+  height: 12px;
+  content: "";
+  transform: rotate(45deg);
+  background: #182337;
+  border-left: 1px solid #596980;
+  border-bottom: 1px solid #596980;
+}
+.beat-message h2 { font-size: clamp(1.65rem, 3.5vw, 2.6rem); line-height: 1.03; margin: 0 0 var(--space-2); }
+.beat-message h2 span { color: var(--gold); }
+.beat-message p, .beat-summary dt { color: var(--on-dark-muted); }
+.beat-message p { margin: var(--space-2) 0; }
+.beat-message .beat-context { font-size: var(--text-sm); }
+.beat-message .beat-celebration { color: var(--gold); }
+.beat-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+  margin: var(--space-4) 0;
+  padding: var(--space-2) 0;
+  border-block: 1px solid #596980;
+}
+.beat-summary div { display: grid; gap: var(--space-1); }
+.beat-summary dt { font-size: var(--text-xs); }
+.beat-summary dd { margin: 0; font: 800 1.65rem/1 var(--head); font-variant-numeric: tabular-nums; }
+.beat-link { margin-top: var(--space-4); }
+
+.member-tabs + .beat-panel { margin-top: var(--space-4); }
+@keyframes clubhouse-enter { from { opacity: 0; transform: translateY(5px); } }
+@media (max-width: 670px) {
+  .clubhouse-actions, .beat-content { grid-template-columns: 1fr; }
+  .beat-message::before { top: -7px; left: calc(50% - 6px); transform: rotate(135deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .clubhouse-stage { animation: none; }
+  .clubhouse-tile { transition: none; }
+  .clubhouse-tile:hover { transform: none; }
+}

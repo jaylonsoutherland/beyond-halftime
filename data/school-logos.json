@@ -1,0 +1,214 @@
+{
+  "aamu": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/2023/11/12/AAMU_BULLDOG_LOGO.png"
+  },
+  "albany": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2018/7/5/ASU.png"
+  },
+  "alcorn": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/2018/5/2/school_alcorn.png"
+  },
+  "allen": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2024/8/7/Allen_University_Logo.png"
+  },
+  "alst": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/logos/a5.png"
+  },
+  "bcu": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/2021/5/27/BC_SecondaryColor_2015_1_.png"
+  },
+  "benedict": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2014/2/6/BC_Logo.jpg"
+  },
+  "bluefield": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/2024/8/3/Bstate_Primary_Sir_Blue.png"
+  },
+  "bowie": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/logos/b18.png"
+  },
+  "central": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2024/8/7/Central_State_University_Logo.png"
+  },
+  "claflin": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/logos/Claflin_Panthers.png"
+  },
+  "clark": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2024/8/7/Clark_Atlanta.png"
+  },
+  "coppin": {
+    "source": "https://meacsports.com/sports/2008/7/5/1506257.aspx",
+    "image": "https://meacsports.com/images/logos/coppin_logo_200px.png"
+  },
+  "delaware": {
+    "source": "https://meacsports.com/sports/2008/7/5/1506257.aspx",
+    "image": "https://meacsports.com/images/2024/1/31/DSU_Hornet_Updated_Full_Color_Logo.png"
+  },
+  "ecsu": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/logos/escu_site.png"
+  },
+  "edward": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2024/8/7/Edward_Waters_University_Tiger_Logo.png"
+  },
+  "famu": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/logos/site.png"
+  },
+  "fayetteville": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/2019/7/31/FSU_logo.png"
+  },
+  "fmu": {
+    "source": "https://thesunconference.com/",
+    "image": "https://thesunconference.com/images/2021/8/14/FMU.png"
+  },
+  "fortvalley": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2014/2/6/Wildcat_Logo.jpg"
+  },
+  "grambling": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/2018/5/2/school_grambling.png"
+  },
+  "hampton": {
+    "source": "https://caasports.com/",
+    "image": "https://caasports.com/images/2024/1/27/Hampton.png"
+  },
+  "howard": {
+    "source": "https://meacsports.com/sports/2008/7/5/1506257.aspx",
+    "image": "https://meacsports.com/images/2024/6/18/HOWARD_BISON_LEAPING_OUTLINED.png"
+  },
+  "jackson": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/2018/5/2/school_jackson.png"
+  },
+  "jcsu": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/logos/j8.png"
+  },
+  "kentucky": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2024/8/7/Kentucky_State_University_Logo.png"
+  },
+  "lane": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2024/8/7/Lane_College_Dragon_Logo.png"
+  },
+  "langston": {
+    "source": "https://soonerathletic.org/",
+    "image": "https://soonerathletic.org/images/2024/7/8/langston.png"
+  },
+  "lemoyne": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2018/7/9/LOC2.png"
+  },
+  "lincoln": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/2018/10/23/Lions_Primary_A.png"
+  },
+  "livingstone": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/logos/k11.png"
+  },
+  "miles": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2014/2/6/Miles_College_Golden_Bears_Logo__1_.jpg"
+  },
+  "morehouse": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2021/10/20/Morehouse.png"
+  },
+  "morgan": {
+    "source": "https://meacsports.com/sports/2008/7/5/1506257.aspx",
+    "image": "https://meacsports.com/images/2008/6/7/MSU.gif"
+  },
+  "mvsu": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/2018/5/2/school_mvsu.png"
+  },
+  "ncat": {
+    "source": "https://caasports.com/",
+    "image": "https://caasports.com/images/logos/North-Carolina-AT.png"
+  },
+  "nccu": {
+    "source": "https://meacsports.com/sports/2008/7/5/1506257.aspx",
+    "image": "https://meacsports.com/images/2023/11/7/EAGLE_head_3C_dark.png"
+  },
+  "norfolk": {
+    "source": "https://meacsports.com/sports/2008/7/5/1506257.aspx",
+    "image": "https://meacsports.com/images/2008/6/7/NSU.gif"
+  },
+  "prairie": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/2023/11/10/PVAMU_Logo.png"
+  },
+  "savannah": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2024/8/7/Savannah_State_University_Tiger_Logo.png"
+  },
+  "scsu": {
+    "source": "https://meacsports.com/sports/2008/7/5/1506257.aspx",
+    "image": "https://meacsports.com/images/logos/s5.png"
+  },
+  "shaw": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/logos/Shaw_2019.png"
+  },
+  "southern": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/2018/8/22/Southern_U.png"
+  },
+  "springhill": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2024/8/7/SHC_Badger_Logo.png"
+  },
+  "talladega": {
+    "source": "https://hbcuac.org/",
+    "image": "https://hbcuac.org/images/members/newlogos/Talladega_Tornadoes_version_1.png"
+  },
+  "tennessee": {
+    "source": "https://ovcsports.com/",
+    "image": "https://ovcsports.com/images/logos/TSU_2021.png"
+  },
+  "tuskegee": {
+    "source": "https://thesiac.com/sports/2018/7/9/gen_0709184210.aspx",
+    "image": "https://thesiac.com/images/2018/7/5/TU.png"
+  },
+  "txsu": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/2018/5/2/school_texas_southern.png"
+  },
+  "uapb": {
+    "source": "https://swac.org/standings.aspx?path=football",
+    "image": "https://swac.org/images/2018/5/2/school_uapb.png"
+  },
+  "umes": {
+    "source": "https://meacsports.com/sports/2008/7/5/1506257.aspx",
+    "image": "https://meacsports.com/images/2024/6/18/UMES_Hawk_w_1886_HBCU.png"
+  },
+  "virginiastate": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/logos/vsu_logo_200px.png"
+  },
+  "virginiaunion": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/logos/header_official.png"
+  },
+  "wssu": {
+    "source": "https://theciaa.com/sports/2021/3/23/Membership.aspx",
+    "image": "https://theciaa.com/images/2018/9/23/wssu.png"
+  }
+}

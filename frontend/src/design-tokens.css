@@ -1,0 +1,93 @@
+/* Core brand, semantic surfaces, and shared interaction values. */
+:root {
+  color-scheme: light;
+  --midnight: #101828;
+  --championship: #f4c542;
+  --slate: #344054;
+  --silver: #e4e7ec;
+  --off-white: #fafaf9;
+
+  --prussian: var(--midnight);
+  --bronze: var(--championship);
+  --charcoal: var(--slate);
+  --dust: var(--silver);
+  --porcelain: var(--off-white);
+  --navy: var(--midnight);
+  --ink: var(--midnight);
+  --royal: var(--slate);
+  --royal-dark: var(--midnight);
+  --gold: var(--championship);
+  --gold-text: #705100;
+  --paper: var(--off-white);
+  --surface: #fff;
+  --surface-raised: #f5f6f8;
+  --surface-warm: #fcf5dc;
+  --ice: #eef0f4;
+  --line: var(--silver);
+  --border-strong: #7a8699;
+  --muted: #475467;
+  --link: #253249;
+  --focus: #245cbc;
+  --on-dark: var(--off-white);
+  --on-dark-muted: #c5ccd7;
+  --hover-dark: #253249;
+
+  --body: "DM Sans Variable", Arial, sans-serif;
+  --head: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --stat: "DM Sans Variable", Arial, sans-serif;
+  --text-sm: .875rem;
+  --text-xs: .75rem;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-sm: 0 1px 3px #10182813;
+  --shadow-popover: 0 12px 32px #10182833;
+  --stroke: 1px solid var(--line);
+  --speed-quick: 150ms;
+  --speed-page: 220ms;
+  --ease-out: cubic-bezier(.2,.7,.2,1);
+  --topbar: 64px;
+  --ticker-height: calc(44px + env(safe-area-inset-bottom, 0px));
+  --gutter: clamp(16px,3.3vw,54px);
+
+  color: var(--ink);
+  background: var(--paper);
+  font: 15px/1.5 var(--body);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: var(--off-white);
+  --paper: #0c1220;
+  --surface: var(--midnight);
+  --surface-raised: #182236;
+  --surface-warm: #30291b;
+  --ice: #202c40;
+  --line: #2e3b51;
+  --border-strong: #7b899e;
+  --muted: #b8c3d2;
+  --link: #e4ecfb;
+  --gold-text: var(--championship);
+  --focus: var(--championship);
+  --shadow-sm: 0 1px 3px #05091350;
+  --shadow-popover: 0 12px 34px #05091391;
+  --chart-one: var(--gold);
+  --chart-two: #9dc9ff;
+  --chart-three: #e2b9ff;
+  --chart-four: #80d8ba;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --speed-quick: 0ms;
+    --speed-page: 0ms;
+  }
+}
