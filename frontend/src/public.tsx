@@ -1,5 +1,5 @@
 import { BeatGuide } from './beat-experience'
-import { BotyFinals, BotyFinalsLink, botyFinals } from './boty-finals'
+import { BotyChampions, BotyFinals, BotyFinalsLink, botyFinals } from './boty-finals'
 import { EditorialHome } from './editorial-home'
 import { ConferenceBadge } from './conferences'
 import { BattleWishlist } from './battle-wishlist'
@@ -56,6 +56,7 @@ export function Home({bands, publications, season, error, loading, member}: {mem
           <BotyFinalsLink division={division} season={season}/>
         </aside>
       </div>
+      <BotyChampions season={season}/>
       <figure className="home-pull-quote">
         <blockquote><p>&ldquo;Passion is what remains when recognition is absent and applause has faded.&rdquo;</p></blockquote>
         <figcaption>&mdash; Jaylon Southerland</figcaption>

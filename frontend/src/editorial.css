@@ -385,3 +385,13 @@ html:has(.site-frame){scroll-padding-block-end:calc(var(--ticker-height) + var(-
 .home-pull-quote :is(blockquote, p) { margin: 0; }
 .home-pull-quote p { font-size: clamp(1rem, 2vw, 1.25rem); font-style: italic; }
 .home-pull-quote figcaption { margin-top: 4px; font-size: .875rem; font-weight: 600; }
+
+.boty-champions { margin-block: var(--space-4); padding: var(--space-4); border: var(--stroke); border-inline-start: 4px solid var(--gold); border-radius: var(--radius-lg); background: var(--surface-raised); }
+.boty-champions h2 { margin: 0 0 var(--space-3); font-size: clamp(1.5rem, 3vw, 2rem); }
+.boty-champions ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); list-style: none; margin: 0; padding: 0; }
+.boty-champions li a { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2); border: var(--stroke); border-radius: var(--radius-lg); }
+.boty-champions li a:hover strong { text-decoration: underline; }
+.boty-champions img { flex: none; object-fit: contain; border-radius: 5px; padding: 4px; background: #fff; }
+.boty-champions li span { display: block; }
+.boty-champions li small { display: block; font-weight: 700; }
+@media (max-width: 580px) { .boty-champions ul { grid-template-columns: 1fr; } }
