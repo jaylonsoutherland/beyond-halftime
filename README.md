@@ -2,6 +2,15 @@
 
 Beyond Halftime is an independent HBCU marching band media and evaluation platform by Jaylon Southerland and Kyle Rogers II.
 
+## About the project
+
+Beyond Halftime gives HBCU marching band fans a place to compare performances and explain what they heard. The Film Room brings together footage from the stands and the field. Scorecards and analyst rankings give people a way to record their own evaluations and see how they arrived at a ranking.
+
+## About the creators
+
+**Jaylon Southerland** has a background in information technology at North Carolina A&T and builds projects around sports analytics and HBCU band culture. **Kyle Rogers II** co-created Beyond Halftime. Both contribute as analysts, with individual rankings alongside the shared consensus.
+
+
 ## Open the app
 
 Run this from the project folder in Windows PowerShell:
